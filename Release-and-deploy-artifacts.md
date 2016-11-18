@@ -18,7 +18,7 @@ To finalize the process, the staging repository need to be promoted. The process
 
 This step can be automated by Nexus Staging Maven plugin.
 
-# Additional informations
+# Additional informations on gitflow
 http://nvie.com/posts/a-successful-git-branching-model/
 
 http://danielkummer.github.io/git-flow-cheatsheet/
