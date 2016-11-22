@@ -2,6 +2,8 @@
 
 A gpg key is needed to sign artifacts before deployment. [Detailed process](http://central.sonatype.org/pages/working-with-pgp-signatures.html)  is described by Sonatype.
 
+To avoid typing gpg passphrase multiple times, you can use [[gpg-agent|install gpg agent]]
+
 # Release and deploy
 
 The project use JGitFlow maven plugin to make releases.
